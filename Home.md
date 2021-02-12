@@ -1,6 +1,6 @@
 # Overview
 
-Welcome to the first _**Beginners Guide to Flutter**_ tutorial. 
+Welcome to the _**Beginners Guide to Flutter**_. 
 
 The aim of this series is to get complete beginners familiar with Flutter and how they can start creating their own Apps! 
 
