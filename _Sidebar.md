@@ -1,6 +1,6 @@
 Getting Started
 * [Overview](https://github.com/ldc-studio/flutter_beginner_insta/wiki)
-* [Get Starter Code](https://github.com/ldc-studio/flutter_beginner_insta/wiki/Get-Starter-Code)
+* [Starter Code](https://github.com/ldc-studio/flutter_beginner_insta/wiki/Starter-Code)
 
 Tutorial
 * [Part 1: Insta AppBar](https://github.com/ldc-studio/flutter_beginner_insta/wiki/Part-1:-Insta-AppBar)
