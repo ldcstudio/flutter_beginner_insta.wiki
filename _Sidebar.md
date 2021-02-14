@@ -1,6 +1,6 @@
 Getting Started
 * [Overview](https://github.com/ldc-studio/flutter_beginner_insta/wiki)
-* [Starter Code](https://github.com/ldc-studio/flutter_beginner_insta/wiki/Starter-Code)
+* [Getting Dtarted](https://github.com/ldc-studio/flutter_beginner_insta/wiki/Getting-Started)
 * [UI Breakdown](https://github.com/ldc-studio/flutter_beginner_insta/wiki/UI-Breakdown)
 
 Tutorial
