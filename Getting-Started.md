@@ -1,4 +1,4 @@
-# Getting Started
+# Overview
 
 There are 2 things we need to do before getting started:
 
