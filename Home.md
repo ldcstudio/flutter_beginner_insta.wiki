@@ -7,8 +7,8 @@ I've written this coding exercise for complete beginners. So stay tuned if you'r
 ## Screenshots
 
 <p align="center">
-    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/screenshots/instagram_01.png" width="256" hspace="16">
-    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/screenshots/instagram_02.png" width="256" hspace="16">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/screenshots/instagram_01.png" width="256" vspace="16" hspace="16">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/screenshots/instagram_02.png" width="256" vspace="16" hspace="16">
 </p>
 
 ## Getting Started
@@ -22,7 +22,7 @@ Most of the Widgets introduced in this tutorial are part of a group called [Leve
 Level 1 Widgets are a subset of Flutter Widgets that can be used to create any User Interface (UI) in Flutter.
 
 <p align="center">
-    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/level_1_widgets.png" width="512">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/level_1_widgets.png" vspace="16" width="512">
 </p>
 
 ## Extra Resources
