@@ -11,8 +11,8 @@ This tutorial introduces the following method for building any User Interface (U
 Here's one example of how you might break the Instagram Home Screen down into Sections. 
 
 <p align="center">
-  <img src="screenshots/insta_home_screen.png" width="324" vspace="16" hspace="16">
-  <img src="screenshots/insta_sections.png" width="324" vspace="16" hspace="16">
+  <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_home_screen.png" width="324" vspace="16" hspace="16">
+  <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_sections.png" width="324" vspace="16" hspace="16">
 </p>
 
 Generally there are a few guidelines I like to follow:
@@ -27,28 +27,28 @@ Once each section has been clearly identified, it's time to start thinking about
 
 For simplicity, this beginner tutorial only focuses on Level 1 Widgets. 
 
-**AppBar**
+## AppBar
 
 <p align="center">
-    <img src="screenshots/insta_app_bar.png" width="512" vspace="16">
-</p
-
-**Stories**
-
-<p align="center">
-<img src="screenshots/insta_stories.png" width="512" vspace="16">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_app_bar.png" width="512" vspace="16">
 </p>
 
-**Post**
+## Stories
 
 <p align="center">
-<img src="screenshots/insta_app_bar.png" width="512" vspace="16">
+<img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_stories.png" width="512" vspace="16">
 </p>
 
-**Bottom Navigation**
+## Post
 
 <p align="center">
-<img src="screenshots/insta_bottom_navigation.png" width="512" vspace="16">
+<img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_app_bar.png" width="512" vspace="16">
+</p>
+
+## Bottom Navigation
+
+<p align="center">
+<img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_bottom_navigation.png" width="512" vspace="16">
 </p>
 
 ## Code
