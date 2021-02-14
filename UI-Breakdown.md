@@ -36,19 +36,19 @@ For simplicity, this beginner tutorial only focuses on Level 1 Widgets.
 ## Stories
 
 <p align="center">
-<img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_stories.png" width="512" vspace="16">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_stories.png" width="512" vspace="16">
 </p>
 
 ## Post
 
 <p align="center">
-<img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_app_bar.png" width="512" vspace="16">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_app_bar.png" width="512" vspace="16">
 </p>
 
 ## Bottom Navigation
 
 <p align="center">
-<img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_bottom_navigation.png" width="512" vspace="16">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_bottom_navigation.png" width="512" vspace="16">
 </p>
 
 ## Code
