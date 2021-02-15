@@ -62,7 +62,7 @@ There are a few things worth highlighting in the above code snippet:
 
 ## Challenge
 
-Look-up the following Widgets: SafeArea | Container | Row
+Understand the following Widgets: [SafeArea](https://api.flutter.dev/flutter/widgets/SafeArea-class.html) | [Container](https://api.flutter.dev/flutter/widgets/Container-class.html) | [Row](https://api.flutter.dev/flutter/widgets/Row-class.html)
 
 Replace the mainAxisAlignment property of the Row() with the following:
 * MainAxisAlignment.start
