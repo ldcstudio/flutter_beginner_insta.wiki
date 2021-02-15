@@ -1,24 +1,36 @@
 # Overview
 
-Welcome to Part 2 of the Flutter Beginner Insta tutorial. 
+Welcome to **Part 2** 👍
 
-Hopefully things are making sense and you're starting to gain momentum on your journey to learn Flutter. 
+Hopefully things are starting to make sense, and you're gaining momentum on your journey to learn Flutter. 
 
-Remember there's always the video explanation if the Wiki is too brief (Coming Soon...). Enjoy!
+If you need a little more explanation as to what's going on, checkout the Wiki Walk-through 📹
+
+Course resources can be found [here](https://drive.google.com/drive/u/0/folders/1n7szUDgfhIgOleX4EPMrBAKBpNPO4NyD) 📁
 
 ## Stories
 
-Let's first take a moment to look at the Widget Library.
+The Widget library shows that the Stories Section primarily consists of 2 Rows.
+
+Row 1️⃣
+* "**Stories**" Text
+* "**Watch All**" Text
+
+Row 2️⃣
+* Insta Stories:
+    * Profile Image
+    * Username Text
 
 <p align="center">
     <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_stories.png" width="512" vspace="16">
 </p>
 
-You'll notice in the 2nd Row Widget, due to the repetition of Insta Story, the Widget has only been broken down once. 
+### Notes
 
-This handy abstraction saves us from having to copy out the Widgets for Insta Story every time - just do it once. 
+There are a few things worth highlighting in the Widget library above:
 
-Similar to the Insta AppBar, the mainAxisAlignment.SpaceBetween property of the Row can be used to separate its' children Widgets equally in the available space.
+* Row 1️⃣ provides equal space between Text Widgets
+* Row 2️⃣ only defines the Insta Story once
 
 ### Here's the code:
 
@@ -92,11 +104,15 @@ class InstaStories extends StatelessWidget {
 }
 ```
 
-The main difference here is the _buildInstaStory() method, which if you are new to coding, might seem a little foreign. 
+Firstly, copy and paste the above code into lib/insta-stories.dart 📋
 
-All you have to take away is that by creating _buildInstaStory(), we only have to define the Insta Story Widget once! 
+### Notes
 
-Let's take a closer look: 
+There are a few things worth highlighting in the above code snippet:
+
+* This code snippet is a lot longer than Part 1
+* The _buildInstaStory() method is used to build the Insta Story from the Widget library
+* Each Insta Story has a different username and profile picture
 
 ```javascript
 Container _buildInstaStory({String profileAsset, String title}) {
@@ -116,7 +132,7 @@ Container _buildInstaStory({String profileAsset, String title}) {
 }
 ```
 
-The only 2 things that are unique each time the Widget is used are the profile picture and the username - so we just define those 2 things each time we use it. 
+* Therefore, need to provide a unique username and profile picture for each User Story
 
 ```javascript
 Row(
@@ -142,10 +158,6 @@ Row(
 ),
 ```
 
-Also, by now you've probably noticed the use of the Widgets SizedBox and CircleAvatar and be thinking "Huh, these aren't Level 1 Widgets"? 
+## Challenge
 
-I recommend either watching the video explanation, or just clicking on the hyperlinks above and reading up on them using the Flutter API Docs. 
-
-You've just got to trust me when I say using these Widgets greatly simplifies the alternative of using Containers. 
-
-If you are ready, head on over to Part 3: Insta Post.
+Understand the following Widgets: [SizedBox](https://api.flutter.dev/flutter/widgets/SizedBox-class.html) | [CircleAvatar](https://api.flutter.dev/flutter/material/CircleAvatar-class.html)
