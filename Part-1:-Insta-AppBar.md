@@ -1,22 +1,27 @@
 # Overview
 
-If you haven't already, be sure to go checkout both [Getting Started](https://github.com/ldc-studio/flutter_beginner_insta/wiki/Getting-Started) and [UI Breakdown](https://github.com/ldc-studio/flutter_beginner_insta/wiki/UI-Breakdown).
+If you haven't already, be sure to go checkout both: 
+* [Getting Started](https://github.com/ldc-studio/flutter_beginner_insta/wiki/Getting-Started)
+* [UI Breakdown](https://github.com/ldc-studio/flutter_beginner_insta/wiki/UI-Breakdown)
 
-Also, if you need a little more explanation as to what's going on in this Part of the tutorial, checkout the Wiki Walk-through (Coming Soon...).
+If you need a little more explanation as to what's going on, checkout the Wiki Walk-through 📹
 
-Course resources can be found [here](https://drive.google.com/drive/u/0/folders/1n7szUDgfhIgOleX4EPMrBAKBpNPO4NyD). 
+Course resources can be found [here](https://drive.google.com/drive/u/0/folders/1n7szUDgfhIgOleX4EPMrBAKBpNPO4NyD) 📁
 
 ## AppBar
 
 In the first part of this tutorial we'll be coding up the Insta AppBar.
 
+The Widget library shows that the AppBar primarily consists of:
+* 📷 Icon
+* 🔤 Text
+* ✉️ Icon
+
+The Row is used to layout its children Widgets horizontally, and the Container gives the Row access to properties such as height and padding.
+
 <p align="center">
     <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_app_bar.png" width="512" vspace="16">
 </p>
-
-The Widget library shows that the AppBar really just consists of 2 Icons and a Text Widget. 
-
-The Row is used to layout these 3 Widgets horizontally, and the Container gives the Row access to properties such as height and padding.
 
 ### Here's the code:
 
@@ -45,9 +50,21 @@ class InstaAppBar extends StatelessWidget {
   }
 }
 ```
+Firstly, copy and paste the above code into lib/insta-app-bar.dart 📋
 
-The only thing worth highlighting here is the mainAxisAlignment property of the Row Widget.
+### Notes
 
-Setting this property to MainAxisAlignment.spaceBetween simply just provides equal space between its children (Camera Icon, Instagram Text, Send Icon).
+There are a few things worth highlighting in the above code snippet:
 
-Try remove this property and see what happens. 
+* SafeArea() is not a Level 1 Widget
+* MainAxisAlignment.spaceBetween property of the Row() is used to provide equal space between children Widgets
+* Image.asset() is used instead of a Text()
+
+## Challenge
+
+Look-up the following Widgets: SafeArea | Container | Row
+
+Replace the mainAxisAlignment property of the Row() with the following:
+* MainAxisAlignment.start
+* MainAxisAlignment.spaceAround
+* MainAxisAlignment.end
