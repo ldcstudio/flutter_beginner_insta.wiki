@@ -110,7 +110,7 @@ Firstly, copy and paste the above code into lib/insta-stories.dart 📋
 
 There are a few things worth highlighting in the above code snippet:
 
-* This code snippet is a lot longer than Part 1
+* This code snippet is a lot longer than Part 1 😞 
 * The _buildInstaStory() method is used to build the Insta Story from the Widget library
 * Each Insta Story has a different username and profile picture
 
