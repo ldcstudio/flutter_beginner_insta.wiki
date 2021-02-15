@@ -132,7 +132,7 @@ Container _buildInstaStory({String profileAsset, String title}) {
 }
 ```
 
-* Therefore, need to provide a unique username and profile picture for each User Story
+Therefore, need to provide a unique username and profile picture for each User Story
 
 ```javascript
 Row(
