@@ -1,24 +1,34 @@
 # Overview
 
-Congratulations on making it to Part 4.
+Congrats on making it to **Part 3** 👍 
 
-In Part 3 we will be building the Insta Post Section, hopefully using largely familiar Widgets to you by now. 
+In **Part 3** we will be building the _Instagram Post Section_. 
 
-If you need to refresh your memory on any of the Widgets used in this lesson, refer to the course resources or Flutter API Docs.
+If you need a little more explanation as to what's going on, checkout the Wiki Walk-through 📹
+
+Course resources can be found [here](https://drive.google.com/drive/u/0/folders/1n7szUDgfhIgOleX4EPMrBAKBpNPO4NyD) 📁
 
 ## Post
 
-Firstly let's take a look at the Widget library defined for the Insta Post.
+The Widget library shows that the Post Section primarily consists of a Row and an Image, where the Row consists of:
+
+* 👬 Profile Image
+* 🔤 Username Text
+* ➖ Menu Icon
 
 <p align="center">
-    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_app_bar.png" width="512" vspace="16">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_post.png" width="512" vspace="16">
 </p>
 
-The only difference here is that the Container is only wrapped around the Row and not the Image. 
+### Notes
 
-Taking a close look at the Insta Post UI, it's clear that the Row requires some padding around the edges whereas the Image does not. 
+There are a few things worth highlighting in the Widget library above:
 
-Recall that the Container Widget is used to provide padding and therefore is not needed for the Image.
+* The Row provides equal spacing between the Profile, Username and the Icon
+
+* The Post Image does not require any padding as it must stretch to be the complete width of the UI; and therefore
+
+* The Container is only wrapped around the Row, not the Image
 
 ### Here's the code:
 
@@ -69,19 +79,23 @@ class InstaPost extends StatelessWidget {
 }
 ```
 
-Another method has been used, similar to Part 2: Insta Stories, too build the profile picture and username of the Row Widget. 
+Firstly, copy and paste the above code into lib/insta-post.dart 📋
 
-The main reason for doing this is to improve the readability of the code. 
+### Notes
 
-Also, in order to be able to reuse the Insta Post Widget in our app, there are 3 inputs required of profileAsset, postAsset, and username. 
+There are a few things worth highlighting in the above code snippet:
 
-profileAsset is the name of the profile picture.
+* The __buildProfileUsername()_ method improves readability by simplifying the code for the main build method
 
-postAsset is the name of the post picture. 
+* To facilitate code reuse, the Insta Post Widget requires 3 input Strings for:
 
-username is the person who created the post.
+  * _profileAsset_: Profile picture name
 
-To see this in action, let's take a look at where this Section is referenced in main.dart.
+  * _postAsset_: Post picture name
+
+  * _username_: Name of the user
+
+To see this in action, let's look at where the Insta Post Section is used in main.dart.
 
 ```javascript
 InstaPost(
@@ -90,7 +104,3 @@ InstaPost(
   username: 'Benjeeman',
 ),
 ```
-
-Using input parameters to facilitate code reuse is fairly common across coding languages. 
-
-Checkout the Wiki Walk-through to learn more (Coming Soon...).
