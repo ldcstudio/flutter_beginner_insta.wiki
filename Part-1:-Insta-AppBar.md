@@ -1,6 +1,6 @@
 # Overview
 
-If you haven't already, be sure to go checkout both: 
+If you haven't already, be sure to go checkout: 
 * [Getting Started](https://github.com/ldc-studio/flutter_beginner_insta/wiki/Getting-Started)
 * [UI Breakdown](https://github.com/ldc-studio/flutter_beginner_insta/wiki/UI-Breakdown)
 
@@ -13,9 +13,9 @@ Course resources can be found [here](https://drive.google.com/drive/u/0/folders/
 In the first part of this tutorial we'll be coding up the Insta AppBar.
 
 The Widget library shows that the AppBar primarily consists of:
-* 📷 Icon
-* 🔤 Text
-* ✉️ Icon
+* 📷 Camera Icon
+* 🔤 Instagram Text
+* ✉️ Send Icon
 
 The Row is used to layout its children Widgets horizontally, and the Container gives the Row access to properties such as height and padding.
 
@@ -56,15 +56,15 @@ Firstly, copy and paste the above code into lib/insta-app-bar.dart 📋
 
 There are a few things worth highlighting in the above code snippet:
 
-* SafeArea() is not a Level 1 Widget
-* MainAxisAlignment.spaceBetween property of the Row() is used to provide equal space between children Widgets
-* Image.asset() is used instead of a Text()
+* SafeArea is not a Level 1 Widget
+* The MainAxisAlignment.spaceBetween property of the Row is used to provide equal space between children Widgets
+* The Instagram Logo Image is used instead of a Text to closer align with the screenshot
 
 ## Challenge
 
 Understand the following Widgets: [SafeArea](https://api.flutter.dev/flutter/widgets/SafeArea-class.html) | [Container](https://api.flutter.dev/flutter/widgets/Container-class.html) | [Row](https://api.flutter.dev/flutter/widgets/Row-class.html)
 
-Replace the mainAxisAlignment property of the Row() with the following:
+Update the mainAxisAlignment property of the Row with the following and observe the result:
 * MainAxisAlignment.start
 * MainAxisAlignment.spaceAround
 * MainAxisAlignment.end
