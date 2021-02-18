@@ -2,7 +2,7 @@
 
 Congrats on making it to **Part 3** 👍 
 
-In **Part 3** we will be building the _Instagram Post Section_. 
+In **Part 3** we will be building the Insta Post Section. 
 
 If you need a little more explanation as to what's going on, checkout the Wiki Walk-through 📹
 
