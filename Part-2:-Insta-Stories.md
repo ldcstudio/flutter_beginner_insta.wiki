@@ -10,16 +10,16 @@ Course resources can be found [here](https://drive.google.com/drive/u/0/folders/
 
 ## Stories
 
-The Widget library shows that the Stories Section primarily consists of 2 Rows.
+The Widget library shows that the Stories Section primarily consists of 2 Rows:
 
 Row 1️⃣
-* "**Stories**" Text
-* "**Watch All**" Text
+* 🔤 "**Stories**" Text
+* 🔤 "**Watch All**" Text
 
 Row 2️⃣
 * Insta Stories:
-    * Profile Image
-    * Username Text
+  * 👬 Profile Image
+  * 🔤 Username Text
 
 <p align="center">
     <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_stories.png" width="512" vspace="16">
@@ -111,8 +111,8 @@ Firstly, copy and paste the above code into lib/insta-stories.dart 📋
 There are a few things worth highlighting in the above code snippet:
 
 * This code snippet is a lot longer than Part 1 😞 
-* The _buildInstaStory() method is used to build the Insta Story from the Widget library
-* Each Insta Story has a different username and profile picture
+* The __buildInstaStory()_ method is used to build the Insta Story, as seen in the Widget library
+* Each Insta Story has a unique Username Text and Profile Image
 
 ```javascript
 Container _buildInstaStory({String profileAsset, String title}) {
@@ -132,7 +132,7 @@ Container _buildInstaStory({String profileAsset, String title}) {
 }
 ```
 
-Therefore, need to provide a unique username and profile picture for each User Story
+Therefore, we need to provide a unique Username and Profile Image for each User Story
 
 ```javascript
 Row(
