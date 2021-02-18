@@ -2,7 +2,7 @@
 
 Congrats on making it to the final Part of the Flutter Beginner Insta tutorial 🍾 🥳  
 
-In **Part 4** we will be building the _Instagram Bottom Navigation Section_. 
+In **Part 4** we will be building the Insta Bottom Navigation Section. 
 
 If you need a little more explanation as to what's going on, checkout the Wiki Walk-through 📹
 
