@@ -56,7 +56,7 @@ Firstly, copy and paste the above code into lib/insta-app-bar.dart 📋
 
 There are a few things worth highlighting in the above code snippet:
 
-* SafeArea is not a Level 1 Widget
+* SafeArea is not a Level 1 Widget (refer to the Challenge below)
 * The MainAxisAlignment.spaceBetween property of the Row is used to provide equal space between children Widgets
 * The Instagram Logo Image is used instead of a Text to closer align with the screenshot
 
