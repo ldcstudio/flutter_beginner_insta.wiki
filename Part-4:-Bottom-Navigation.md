@@ -1,22 +1,20 @@
 # Overview
 
-Welcome to the final Part 4: Insta Bottom Navigation. 
+Congrats on making it to the final Part of the Flutter Beginner Insta tutorial 🍾 🥳  
 
-Depending on how confident you're feeling with the content so far, why not try to challenge yourself to complete this Section before looking at the solution?
+In **Part 4** we will be building the _Instagram Bottom Navigation Section_. 
 
-Here's a link to view a list of the available material icons in Flutter.
+If you need a little more explanation as to what's going on, checkout the Wiki Walk-through 📹
 
-I promise it's not too difficult - don't overthink it! 
+Course resources can be found [here](https://drive.google.com/drive/u/0/folders/1n7szUDgfhIgOleX4EPMrBAKBpNPO4NyD) 📁
 
 ## Bottom Navigation
 
-As always, let's first take a look at the Widget library.
+The Widget library shows that the Bottom Navigation Section primarily consists of a Row with 5 Icons.
 
 <p align="center">
     <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_bottom_navigation.png" width="512" vspace="16">
 </p>
-
-There are 5 icons, each equally spaced horizontally along the screen with a padding around each edge of the Row. 
 
 ### Here's the code:
 
@@ -46,12 +44,4 @@ class InstaBottomNavigation extends StatelessWidget {
 }
 ```
 
-The only tricky thing here is knowing which Icons to use. 
-
-That's all there is too it. 
-
-## Conclusion
-
-I hope this tutorial was easy to follow and that you got how easy it can be to learn, design, and create beautiful apps in Flutter.
-
-Let me know how you found this tutorial here. I'll be reading and incorporating all feedback!!
+Copy and paste the above code into lib/insta-bottom-navigation.dart 📋
