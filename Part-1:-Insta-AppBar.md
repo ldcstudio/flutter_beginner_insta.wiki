@@ -64,7 +64,7 @@ There are a few things worth highlighting in the above code snippet:
 
 Understand the following Widgets: [SafeArea](https://api.flutter.dev/flutter/widgets/SafeArea-class.html) | [Container](https://api.flutter.dev/flutter/widgets/Container-class.html) | [Row](https://api.flutter.dev/flutter/widgets/Row-class.html)
 
-Update the mainAxisAlignment property of the Row with the following and observe the result:
+Update the _mainAxisAlignment_ property of the Row with the following values and observe the result:
 * MainAxisAlignment.start
 * MainAxisAlignment.spaceAround
 * MainAxisAlignment.end
