@@ -17,9 +17,9 @@ Here's one example of how you might break the Instagram Home Screen down into Se
 
 Generally there are a few guidelines I like to follow:
 
-1. Always Group related Widgets together
-2. Always Group persistent Widgets together
-3. Always Group side-by-side Widgets together
+1. **Always** Group related Widgets together
+2. **Always** Group persistent Widgets together
+3. **Always** Group side-by-side Widgets together
 
 ## Widget Library
 
