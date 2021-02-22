@@ -1,10 +1,42 @@
 # Overview
 
-There are 2 things we need to do before getting started:
+There are a few things we need to do before getting started:
 
-1. [Setup Flutter](https://flutter.dev/docs/get-started/install)
-2. [Sign up](https://github.com/) to Github and [fork](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) the flutter-beginner-insta project
+1. Download [Android Studio](https://developer.android.com/studio)
+2. [Setup Flutter](https://flutter.dev/docs/get-started/install)
+3. Get Project [Source Code](https://github.com/ldcstudio/flutter_beginner_insta) from Github
 
-Both of these things should be relatively easy (famous last words I know). 
+Don't stress, all of these things should be relatively easy (famous last words I know).
 
-If you get stuck, be sure to checkout the **Flutter-Beginner-Insta** Wiki Walk-through 🎥 for a step-by-step guide.
+## Download Android Studio
+
+Android Studio is the Integrated Development Environment (IDE) that we will be using as part of this tutorial.
+
+Visit [Android Studio Developer](https://developer.android.com/studio) to download the required software. Confirm that you select the correct download for your machine (Windows, Mac, etc.). 
+
+Once the software has downloaded, open the .exe to launch the Android Studio Setup Wizard. Accept all of the default settings and select install.
+
+Run the installed application and you should get the following (ignore the Version number):
+
+<p align="center">
+    <img src="https://github.com/ldcstudio/flutter_beginner_insta/blob/main/wiki/welcome_to_android_studio.png" width="512" vspace="16" hspace="16">
+</p>
+
+## Setup Flutter
+
+Let's install the Flutter and Dart plugins for Android Studio.
+
+From the _Welcome to Android Studio_ screen, select the '⚙️ Configure' drop down menu and choose the 'Plugins' option. Once the Plugins screen is displayed, confirm that the 'Marketplace' tab is selected, as shown below:
+
+<p align="center">
+    <img src="https://github.com/ldcstudio/flutter_beginner_insta/blob/main/wiki/plugins_android_studio.png" width="512" vspace="16" hspace="16">
+</p>
+
+Search for and install the following plugins:
+* Flutter
+* Dart
+
+Restart Android Studio when prompted.
+
+## Get Project Source Code from Github
+
