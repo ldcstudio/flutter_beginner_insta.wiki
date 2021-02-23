@@ -15,5 +15,5 @@ Follow these steps to change remote branch in Android Studio:
 3. Select 'Checkout'
 
 <p align="center">
-    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/navigate_to_complete_solution.png" width="512" vspace="16">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/checkout_remote_branch.png" width="512" vspace="16">
 </p>
