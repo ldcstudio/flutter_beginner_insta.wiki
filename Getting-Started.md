@@ -6,7 +6,7 @@ There are a few things we need to do before getting started:
 2. [Setup Flutter](https://flutter.dev/docs/get-started/install)
 3. Get Project [Source Code](https://github.com/ldcstudio/flutter_beginner_insta) from Github
 
-Don't stress, all of these things should be relatively easy (famous last words I know).
+Don't stress, all of these things should be relatively easy (famous last words I know) 😁 
 
 ## Download Android Studio
 
@@ -40,3 +40,17 @@ Restart Android Studio when prompted.
 
 ## Get Project Source Code from Github
 
+If you don't already have a Github account -> [join Github](https://github.com/join) :octocat:
+
+The next step is to make a local copy of the project source code, this is called cloning. 
+
+Open Android Studio and select the main menu option 'Get from Version Control'. 
+
+Once the Version Control menu is displayed:
+
+1. Select 'Git' from the drop down menu
+2. Enter the projects url 'https://github.com/ldcstudio/flutter_beginner_insta'
+3. Choose where you want Android Studio to save the project
+4. Select the 'Clone' button
+
+Well done! You have successfully cloned your first project from Github.
