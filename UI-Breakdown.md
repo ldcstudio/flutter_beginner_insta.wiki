@@ -41,7 +41,7 @@ For simplicity, this beginner tutorial only focuses on Level 1 Widgets.
 ### Post
 
 <p align="center">
-    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_app_bar.png" width="512" vspace="16">
+    <img src="https://github.com/ldc-studio/flutter_beginner_insta/blob/main/wiki/insta_post.png" width="512" vspace="16">
 </p>
 
 ### Bottom Navigation
