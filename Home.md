@@ -29,7 +29,7 @@ Level 1 Widgets are a subset of Flutter Widgets that can be used to create any U
 
 ## Getting Started
 
-Visit the [Getting Started](https://flutter.dev/docs/get-started/install) Wiki page to setup Flutter and download the starter code.
+Visit the [Getting Started](https://github.com/ldcstudio/flutter_beginner_insta/wiki/Getting-Started) Wiki page to setup Flutter and download the starter code.
 
 ## Extra Resources
 
